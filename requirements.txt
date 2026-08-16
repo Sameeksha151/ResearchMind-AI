@@ -1,0 +1,5 @@
+streamlit==1.50.0
+PyMuPDF==1.26.4
+requests==2.32.5
+python-dotenv==1.1.1
+PyMuPDF
